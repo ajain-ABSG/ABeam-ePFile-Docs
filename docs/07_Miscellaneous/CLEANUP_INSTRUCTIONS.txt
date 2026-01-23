@@ -1,0 +1,44 @@
+# Cleanup Script - Move old files to docs/
+
+The following files should be moved to docs/ folder:
+- ARCHITECTURE.md
+- BACKEND_STACK_COMPARISON.md  
+- CHANGELOG.md
+- CONTRIBUTING.md
+- DEPLOYMENT_COMPLETE.md
+- DEPLOY_TO_GITHUB.md
+- DEVELOPMENT_SETUP.md
+- GITHUB_REPOSITORY_SETUP.md
+- GITHUB_SETUP.md
+- IMPLEMENTATION_GUIDE.md
+- LICENSE
+- PROJECT_STRUCTURE.md
+- QUICK_REFERENCE.md
+- README_GITHUB_DEPLOYMENT.md
+- ROADMAP.md
+- SUCCESSFACTORS_INTEGRATION.md
+
+Use command:
+```bash
+cd "c:\Users\basingh\OneDrive - ABeam Consulting Ltd\Documents\Personal\01_Projects\ePFile"
+
+# Move files to docs
+Move-Item -Path ARCHITECTURE.md -Destination docs\
+Move-Item -Path BACKEND_STACK_COMPARISON.md -Destination docs\
+Move-Item -Path CHANGELOG.md -Destination docs\
+Move-Item -Path CONTRIBUTING.md -Destination docs\
+Move-Item -Path DEPLOYMENT_COMPLETE.md -Destination docs\
+Move-Item -Path DEPLOY_TO_GITHUB.md -Destination docs\
+Move-Item -Path DEVELOPMENT_SETUP.md -Destination docs\
+Move-Item -Path GITHUB_REPOSITORY_SETUP.md -Destination docs\
+Move-Item -Path GITHUB_SETUP.md -Destination docs\
+Move-Item -Path IMPLEMENTATION_GUIDE.md -Destination docs\
+Move-Item -Path LICENSE -Destination docs\
+Move-Item -Path PROJECT_STRUCTURE.md -Destination docs\
+Move-Item -Path QUICK_REFERENCE.md -Destination docs\
+Move-Item -Path README_GITHUB_DEPLOYMENT.md -Destination docs\
+Move-Item -Path ROADMAP.md -Destination docs\
+Move-Item -Path SUCCESSFACTORS_INTEGRATION.md -Destination docs\
+```
+
+Or simply delete root files since docs/ folder already has updated versions.
